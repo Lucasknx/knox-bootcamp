@@ -1,0 +1,1 @@
+Dia 1: instale Node, VS Code + ESLint, Git, cree cuenta nueva y subi test.js a knox-bootcamp.  echo Costo: ordenar el email y cuenta nueva de GitHub y destrabar la autenticacion del push.  echo Aprendi: como inicializar un repo local, enlazarlo a GitHub y subir cambios desde terminal.
