@@ -41,3 +41,16 @@ catch (error) {
   }
   }
   probar();
+  async function  miflujoencadenado(){
+    try{
+      const paso1 =await prueba("paso uno listo", false);
+      console.log(paso1);
+      const paso2 = await prueba(paso1+" acabo de encadenar esto", false);
+      console.log(paso2);
+    }
+    catch (error) {
+    console.log("Fallo en cadena:", error);
+  }
+  }
+
+miflujoencadenado();
